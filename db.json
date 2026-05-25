@@ -1,0 +1,25 @@
+{
+  "tasks": [
+    {
+      "id": "1",
+      "title": "Morning Exercise",
+      "completed": false
+    },
+    {
+      "id": "nrVbky_Hdx0",
+      "title": "api",
+      "completed": false
+    },
+    {
+      "id": "kau1HfQeRLc",
+      "title": "having a new app",
+      "completed": false
+    },
+    {
+      "id": "5rfzFxJbWww",
+      "title": "call a friend ",
+      "completed": false
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
